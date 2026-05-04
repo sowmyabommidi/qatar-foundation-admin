@@ -1,0 +1,5 @@
+web:
+  - name: qatar-foundation-admin
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:create_app()
